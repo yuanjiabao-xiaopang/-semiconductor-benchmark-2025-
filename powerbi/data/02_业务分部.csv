@@ -1,0 +1,81 @@
+﻿公司,年份,业务分部,营收_百万美元
+NVIDIA,2021,Data Center,6696.0
+NVIDIA,2021,Gaming,7759.0
+NVIDIA,2021,Pro Viz,1053.0
+NVIDIA,2021,Automotive,536.0
+NVIDIA,2021,OEM Other,631.0
+NVIDIA,2022,Data Center,10613.0
+NVIDIA,2022,Gaming,12462.0
+NVIDIA,2022,Pro Viz,2111.0
+NVIDIA,2022,Automotive,566.0
+NVIDIA,2022,OEM Other,1162.0
+NVIDIA,2023,Data Center,15005.0
+NVIDIA,2023,Gaming,9067.0
+NVIDIA,2023,Pro Viz,1544.0
+NVIDIA,2023,Automotive,903.0
+NVIDIA,2023,OEM Other,455.0
+NVIDIA,2024,Data Center,47525.0
+NVIDIA,2024,Gaming,10447.0
+NVIDIA,2024,Pro Viz,1553.0
+NVIDIA,2024,Automotive,1091.0
+NVIDIA,2024,OEM Other,306.0
+NVIDIA,2025,Data Center,115186.0
+NVIDIA,2025,Gaming,11350.0
+NVIDIA,2025,Pro Viz,1879.0
+NVIDIA,2025,Automotive,1694.0
+NVIDIA,2025,OEM Other,389.0
+Qualcomm,2021,QCT,27016.0
+Qualcomm,2021,QTL,6320.0
+Qualcomm,2021,QSI/Other,230.0
+Qualcomm,2022,QCT,37677.0
+Qualcomm,2022,QTL,6358.0
+Qualcomm,2022,QSI/Other,165.0
+Qualcomm,2023,QCT,30382.0
+Qualcomm,2023,QTL,5306.0
+Qualcomm,2023,QSI/Other,132.0
+Qualcomm,2024,QCT,33196.0
+Qualcomm,2024,QTL,5572.0
+Qualcomm,2024,QSI/Other,194.0
+Qualcomm,2025,QCT,38367.0
+Qualcomm,2025,QTL,5582.0
+Qualcomm,2025,QSI/Other,335.0
+Texas Instruments,2021,Analog,14050.0
+Texas Instruments,2021,Embedded,3052.0
+Texas Instruments,2021,Other,1242.0
+Texas Instruments,2022,Analog,15359.0
+Texas Instruments,2022,Embedded,3365.0
+Texas Instruments,2022,Other,1304.0
+Texas Instruments,2023,Analog,13040.0
+Texas Instruments,2023,Embedded,3366.0
+Texas Instruments,2023,Other,1113.0
+Texas Instruments,2024,Analog,12161.0
+Texas Instruments,2024,Embedded,2532.0
+Texas Instruments,2024,Other,948.0
+Texas Instruments,2025,Analog,13565.0
+Texas Instruments,2025,Embedded,2832.0
+Texas Instruments,2025,Other,1285.0
+Infineon,2021,Automotive,5726.9
+Infineon,2021,Green Industrial Power,1824.2
+Infineon,2021,Power & Sensor,3866.0
+Infineon,2021,Connected Secure,1652.7
+Infineon,2021,Other,14.2
+Infineon,2022,Automotive,6860.9
+Infineon,2022,Green Industrial Power,1884.7
+Infineon,2022,Power & Sensor,4285.4
+Infineon,2022,Connected Secure,1918.4
+Infineon,2022,Other,21.1
+Infineon,2023,Automotive,8948.4
+Infineon,2023,Green Industrial Power,2394.0
+Infineon,2023,Power & Sensor,4123.5
+Infineon,2023,Connected Secure,2221.4
+Infineon,2023,Other,19.5
+Infineon,2024,Automotive,8336.5
+Infineon,2024,Green Industrial Power,2089.5
+Infineon,2024,Power & Sensor,4100.2
+Infineon,2024,Connected Secure,1627.1
+Infineon,2024,Other,4.3
+Infineon,2025,Automotive,8379.5
+Infineon,2025,Green Industrial Power,1846.4
+Infineon,2025,Power & Sensor,4763.7
+Infineon,2025,Connected Secure,1605.3
+Infineon,2025,Other,3.4

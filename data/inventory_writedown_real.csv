@@ -1,0 +1,11 @@
+﻿ticker,name,fiscal_year,db_year,writedown_usd_m,note,gm_net_impact_pct,source
+NVDA,NVIDIA,FY2025,2025.0,3700.0,"拨备总额 + 超额采购义务,含H20相关",-2.3,"10-K FY2026, 比较期 FY2025 数据"
+AMD,AMD,CY2025 Q2,2025.0,800.0,"MI308 出口管制,2025年Q2单季",,10-Q Q2 2025
+AVGO,Broadcom,-,,,"未单独披露(并入COGS,低于重要性阈值)",,-
+QCOM,Qualcomm,-,,,未单独披露,,-
+TXN,Texas Instruments,-,,,未单独披露(隐含在COGS),,-
+ADI,Analog Devices,-,,,未单独披露,,-
+IFX.DE,Infineon,-,,,年报未单独披露具体金额(参考毛利率回撤),,-
+MU,Micron,FY2023,2023.0,,"2023下行期巨亏,绝对减值未单独列示,但毛利率跌破0(回撤54pct)是10家最严重",,代理指标(毛利率回撤)
+AMAT,Applied Materials,-,,,未单独披露,,-
+2454.TW,MediaTek,-,,,未单独披露,,-
